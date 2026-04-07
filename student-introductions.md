@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### [Mukul Anand Sengar]
+- **GitHub Username:** @mukul-329
+- **Location:** India
+- **Background:** DevOps Engineer
+- **Learning Goals:** Master Git for Automation.
+- **Fun Fact:** I don't know AI.
+- **Date Added:** April 7, 2026
 
 
